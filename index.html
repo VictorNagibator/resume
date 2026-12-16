@@ -120,7 +120,6 @@
     padding: 4px 11px; cursor: pointer;
   }
   .chip:hover { background: rgba(126,198,153,.08); border-style: solid; }
-  .foot { margin-top: 18px; color: var(--dim); font-size: 12px; text-align: center; }
   @media (max-width: 640px) {
     body { font-size: 12px; padding: 14px 16px 24px; }
     .input-line input { font-size: 16px; }
@@ -158,7 +157,6 @@
 </div>
 
 <div class="chips" id="chips"></div>
-<div class="foot" id="foot"></div>
 
 <script>
 (function () {
@@ -176,7 +174,6 @@
       pdf: 'Donskoi_Viktor_CV_RU.pdf',
       banner: 'psql (19.1, resume edition)\nВведите "help", чтобы получить справку. Или жмите на команды под терминалом.',
       try: 'попробуйте:',
-      foot: 'Сделано без фреймворков. Данные проверены pg_integrity_checksums ✓',
       help: [
         ['help', 'эта справка'],
         ['\\d', 'список таблиц'],
@@ -298,7 +295,6 @@
       pdf: 'Donskoi_Viktor_CV_EN.pdf',
       banner: 'psql (19.1, resume edition)\nType "help" for help. Or click the commands below the terminal.',
       try: 'try:',
-      foot: 'No frameworks were harmed. Data verified by pg_integrity_checksums ✓',
       help: [
         ['help', 'this help'],
         ['\\d', 'list tables'],
@@ -695,7 +691,6 @@
       b.addEventListener('click', function () { type(c[1]); });
       chips.appendChild(b);
     });
-    document.getElementById('foot').textContent = t.foot;
     updateScore();
   }
 
